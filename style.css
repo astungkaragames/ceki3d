@@ -53,7 +53,7 @@ footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; }
 footer nav a { padding: .4rem 0; }
 footer small { flex-basis: 100%; color: var(--soft); font-size: .95rem; }
 
-/* Privacy policy */
+/* Privacy policy and account deletion */
 .policy { max-width: 44rem; padding: 2rem 0 4rem; }
 .policy .home img { width: 10rem; }
 .policy .jump { margin-top: 1.5rem; }
@@ -61,7 +61,9 @@ footer small { flex-basis: 100%; color: var(--soft); font-size: .95rem; }
 .policy section + section { margin-top: 4rem; border-top: 2px solid var(--edge); }
 .policy h1, .policy h2 { font: 700 clamp(1.8rem, 5vw, 2.6rem)/1.2 "Cinzel Decorative", serif; color: var(--gold); }
 .policy h3 { margin-top: 2.2rem; font-size: 1.2rem; line-height: 1.4; color: var(--gold); }
-.policy p { margin-top: .8rem; }
+.policy p, .policy ol, .policy ul { margin-top: .8rem; }
+.policy ol, .policy ul { padding-left: 1.4rem; }
+.policy li { margin-top: .3rem; }
 .policy .date { color: var(--soft); }
 
 @media (max-width: 44rem) {
