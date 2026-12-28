@@ -1,6 +1,6 @@
 # Ceki 3D: aturan main
 
-Dokumen ini menjelaskan aturan ceki seperti yang dijalankan game Ceki 3D per 28 Desember 2026. Tampilan game dijelaskan di [layar.md](layar.md).
+Dokumen ini menjelaskan aturan ceki seperti yang dijalankan game Ceki 3D per 28 Desember 2026. Tampilan game dijelaskan di [layar.md](layar.md). Kembali ke [daftar isi](index.md).
 
 Ceki adalah permainan kartu tradisional Bali. Di Ceki 3D, satu pemain melawan tiga pemain komputer di satu meja. Game ini untuk hiburan dan tidak memakai taruhan uang. Kepeng adalah skor di dalam permainan.
 
