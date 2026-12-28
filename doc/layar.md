@@ -1,6 +1,6 @@
 # Ceki 3D: layar yang tersedia
 
-Dokumen ini menjelaskan semua layar di game Ceki 3D per 28 Desember 2026. Aturan dan istilahnya dijelaskan di [aturan-main.md](aturan-main.md).
+Dokumen ini menjelaskan semua layar di game Ceki 3D per 28 Desember 2026. Aturan dan istilahnya dijelaskan di [aturan-main.md](aturan-main.md). Kembali ke [daftar isi](index.md).
 
 Ceki 3D adalah game kartu ceki gaya Bali untuk ponsel Android dan iPhone. Game ini hanya memakai posisi mendatar (landscape). Teksnya berbahasa Indonesia, dengan istilah ceki yang tidak diterjemahkan. Permainan berjalan tanpa internet.
 
