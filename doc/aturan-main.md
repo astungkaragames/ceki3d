@@ -150,7 +150,7 @@ Kalau kartu yang ditunggu sudah pernah dibuang sebelum pemain mulai menunggunya,
 
 ## Kepeng dan poin
 
-- Taruhan awal 10 kepeng per pemain, jadi pot berisi 40 kepeng. Angka ini sementara. [Asumsi]
+- Setiap pemain memasukkan 10 kepeng ke pot, jadi pot berisi 40 kepeng. Angka ini sementara. [Asumsi]
 - Ngamatiang: pemenang mengambil pot. [Pasti] Pemain yang mengambil kartu itu dari dek tidak membayar tambahan.
 - Ngandang: pemain lain membayar dobel. [Pasti] Dobel diartikan sebagai total 20 kepeng per pemain: 10 yang sudah ada di pot dan 10 lagi. [Asumsi]
 - Dek habis tanpa pemenang: ronde seri, tidak ada yang mendapat poin, dan pot terbawa ke ronde berikutnya. [Pasti] Di ronde itu semua pemain membayar 10 kepeng lagi. [Asumsi]
@@ -213,7 +213,7 @@ Pengaruh nomor 1 sampai 4 sudah diuji di tabel simulasi di atas.
 | 2 | Mecari bisa menang dengan kartu dek pemain lain, seperti mejaga. | Apakah itu benar, atau mecari hanya bisa menang dengan kartu dek sendiri? |
 | 3 | Mbet: lembar yang tersisa tetap bisa menang. | Apakah gambar yang sudah pernah dibuang menjadi mati bagi pemain yang baru menunggunya? |
 | 4 | Dengan dua soca, dua kartu terakhir boleh berbeda. | Apakah mejaga harus punya pasangan? |
-| 5 | Dobel berarti total dua kali taruhan awal per pemain, termasuk yang sudah di pot. | Atau dua kali taruhan awal di luar yang sudah di pot? |
+| 5 | Dobel berarti setiap pemain membayar total 20 kepeng, termasuk 10 yang sudah di pot. | Atau 20 kepeng di luar yang sudah di pot? |
 | 6 | Paling sedikit dua soca untuk menang. | Apakah jumlah ini benar di daerahmu? |
 | 7 | Semua pemain tahu siapa yang mecari atau mejaga. | Apakah pemain yang menunggu harus mengumumkannya? |
 | 8 | Kalau dua pemain bisa menang bersamaan, pengambil kartu didahulukan, lalu menurut urutan giliran. | Apakah ada urutan lain, misalnya ngandang atau mejaga lebih dulu? |
@@ -224,6 +224,6 @@ Pengaruh nomor 1 sampai 4 sudah diuji di tabel simulasi di atas.
 | 13 | Istilah *minde* belum punya akibat apa pun, karena aturannya belum diketahui. | Apa arti dan akibat minde? |
 | 14 | Likas masuk keluarga cakra bersama Lojor. | Apakah susunan keluarga ini benar? |
 | 15 | Nama kartu mengikuti catatan Badung tahun 1941. | Nama mana yang paling dikenal pemain sekarang? |
-| 16 | Taruhan awal 10 dan kepeng awal 500. Yang kurang dari 20 kembali ke 500. | Apakah jumlah ini terasa pas dan menantang? |
+| 16 | Setiap pemain memasukkan 10 kepeng ke pot, dan kepeng awal 500. Yang kurang dari 20 kembali ke 500. | Apakah jumlah ini terasa pas dan menantang? |
 
 Kalau kamu memberi pendapat kedua, tolong pisahkan antara aturan ceki yang kamu ketahui dari sumber (sebutkan sumber dan daerahnya) dan saran desain game darimu sendiri.
