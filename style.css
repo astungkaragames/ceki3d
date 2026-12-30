@@ -75,3 +75,13 @@ footer small { flex-basis: 100%; color: var(--soft); font-size: .95rem; }
   .sets { grid-template-columns: 1fr; gap: 2.5rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Player guide */
+.guide { position: relative; padding-top: 1.25rem; }
+.guide .lang { top: 1.5rem; right: 0; }
+.guide h1 { margin-top: 2rem; }
+.guide h2 { margin-top: 3rem; font-size: clamp(1.4rem, 3.4vw, 1.9rem); }
+.guide .sets { margin: 2rem 0; }
+.guide .sets h3 { margin-top: 1.2rem; }
+.guide .sets p { margin-top: .3rem; }
+.rules .more { margin-bottom: 1.5rem; font-weight: 700; font-size: 1.2rem; }
