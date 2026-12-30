@@ -27,7 +27,7 @@ a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-ra
 /* Home page */
 .hero { position: relative; width: min(100% - 2.5rem, 70rem); height: min(56svh, 28rem); min-height: 20rem; margin: 1.25rem auto 0; overflow: hidden; border: 2px solid var(--edge); border-radius: 1.2rem; }
 .hero .scene { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
-.hero .logo { position: absolute; z-index: 1; left: 62%; top: 7%; width: 27%; transform: translateX(-50%); }
+.hero .logo { position: absolute; z-index: 1; right: 2.5%; bottom: 5%; width: 29%; }
 
 .intro { padding: 2.5rem 0 5rem; }
 .intro h1 { max-width: 24ch; font: 700 clamp(2rem, 4vw, 3rem)/1.15 "Cinzel Decorative", serif; color: var(--gold); text-wrap: balance; }
@@ -70,7 +70,7 @@ footer small { flex-basis: 100%; color: var(--soft); font-size: .95rem; }
 @media (max-width: 44rem) {
   .hero { height: 60svh; min-height: 24rem; max-height: 34rem; }
   .hero .scene { object-position: 49% 50%; }
-  .hero .logo { left: 50%; top: 4.5rem; width: min(74%, 20rem); }
+  .hero .logo { right: 4%; bottom: 3%; width: min(56%, 16rem); }
   .intro { padding-bottom: 4rem; }
   .rules { padding: 3.5rem 0; }
   .sets { grid-template-columns: 1fr; gap: 2.5rem; }
