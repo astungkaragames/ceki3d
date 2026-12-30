@@ -25,13 +25,12 @@ a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-ra
 .lang:hover { background: #734429; }
 
 /* Home page */
-.hero { position: relative; height: min(82svh, 56.25vw); min-height: 32rem; overflow: hidden; }
+.hero { position: relative; width: min(100% - 2.5rem, 70rem); height: min(56svh, 28rem); min-height: 20rem; margin: 1.25rem auto 0; overflow: hidden; border: 2px solid var(--edge); border-radius: 1.2rem; }
 .hero .scene { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
-.hero::after { content: ""; position: absolute; inset: auto 0 0; height: 30%; background: linear-gradient(transparent, var(--night)); }
-.hero .logo { position: absolute; z-index: 1; left: 7%; top: 50%; width: min(38vw, 34rem); transform: translateY(-50%); }
+.hero .logo { position: absolute; z-index: 1; right: 2.5%; bottom: 5%; width: 29%; }
 
-.intro { padding: 1.5rem 0 6rem; }
-.intro h1 { max-width: 19ch; font: 700 clamp(2rem, 5vw, 3.75rem)/1.15 "Cinzel Decorative", serif; color: var(--gold); text-wrap: balance; }
+.intro { padding: 2.5rem 0 5rem; }
+.intro h1 { max-width: 24ch; font: 700 clamp(2rem, 4vw, 3rem)/1.15 "Cinzel Decorative", serif; color: var(--gold); text-wrap: balance; }
 .intro p { max-width: 36rem; margin-top: 1.4rem; font-size: 1.2rem; }
 .intro .soon { font-weight: 700; color: var(--gold); }
 
@@ -67,9 +66,9 @@ footer small { flex-basis: 100%; color: var(--soft); font-size: .95rem; }
 .policy .date { color: var(--soft); }
 
 @media (max-width: 44rem) {
-  .hero { height: 76svh; min-height: 30rem; max-height: 44rem; }
+  .hero { height: 60svh; min-height: 24rem; max-height: 34rem; }
   .hero .scene { object-position: 49% 50%; }
-  .hero .logo { left: 50%; top: 5.25rem; width: min(80vw, 24rem); transform: translateX(-50%); }
+  .hero .logo { right: 4%; bottom: 3%; width: min(56%, 16rem); }
   .intro { padding-bottom: 4rem; }
   .rules { padding: 3.5rem 0; }
   .sets { grid-template-columns: 1fr; gap: 2.5rem; }
@@ -84,4 +83,3 @@ footer small { flex-basis: 100%; color: var(--soft); font-size: .95rem; }
 .guide .sets { margin: 2rem 0; }
 .guide .sets h3 { margin-top: 1.2rem; }
 .guide .sets p { margin-top: .3rem; }
-.rules .more { margin-bottom: 1.5rem; font-weight: 700; font-size: 1.2rem; }
