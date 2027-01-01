@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Undangan meja Ceki 3D</title>
+  <meta name="description" content="Gabung ke meja Ceki 3D. Join a Ceki 3D table.">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#1a1410">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Undangan meja Ceki 3D">
+  <meta property="og:description" content="Gabung ke meja Ceki 3D. Join a Ceki 3D table.">
+  <meta property="og:image" content="https://cempakakarya.id/ceki3d/img/share.jpg">
+  <link rel="icon" href="img/icon.png">
+  <link rel="apple-touch-icon" href="img/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .join { text-align: center; }
+    .join .home img { margin-inline: auto; }
+    .join h1 { margin-top: 1.5rem; }
+    .join p { margin-top: 1.2rem; }
+    .join .code { font-size: 2.5rem; font-weight: 700; letter-spacing: .2em; color: var(--gold); user-select: all; }
+    .join .button { display: block; margin-top: 1.2rem; padding: .9rem 1rem; border: 2px solid #c98f4e; border-radius: .8rem; background: #5a3420; color: var(--cream); font-weight: 700; text-decoration: none; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main class="policy join wrap">
+    <a class="home" href="./"><img src="img/logo.webp" width="984" height="676" alt="Ceki 3D"></a>
+    <h1 data-en="You're invited to a table">Kamu diundang ke satu meja</h1>
+
+    <div id="invite" hidden>
+      <p data-en="Table code">Kode meja</p>
+      <p class="code" id="code"></p>
+      <a class="button" id="open" href="ceki3d://join" data-en="Open in Ceki 3D">Buka di Ceki 3D</a>
+      <p data-en="If nothing happens, open Ceki 3D, tap Join Table and type this code.">Kalau tidak terjadi apa-apa, buka Ceki 3D, ketuk Gabung Meja, lalu ketik kode ini.</p>
+    </div>
+    <p id="broken" data-en="This link has no table code. Ask your friend to send the invite again.">Link ini tidak berisi kode meja. Minta temanmu mengirim undangan lagi.</p>
+
+    <div id="android">
+      <p data-en="Don't have the game yet? At present only testers can install it from Play Store.">Belum punya game-nya? Saat ini hanya tester yang bisa memasangnya dari Play Store.</p>
+      <a class="button" href="https://play.google.com/store/apps/details?id=com.astungkaragames.ceki3d" data-en="Open Play Store">Buka Play Store</a>
+    </div>
+    <p id="iphone" hidden data-en="At present Ceki 3D is not in the App Store.">Saat ini Ceki 3D belum ada di App Store.</p>
+  </main>
+  <script>
+    // As in the game: Bahasa Indonesia for a phone set to it, English for any other.
+    if (!/^(id|in)\b/i.test(navigator.language || "")) {
+      document.documentElement.lang = "en";
+      document.title = "Ceki 3D table invite";
+      document.querySelectorAll("[data-en]").forEach(function (e) { e.textContent = e.dataset.en; });
+    }
+    var code = new URLSearchParams(location.search).get("code") || "";
+    if (/^[A-Za-z0-9]{1,12}$/.test(code)) {
+      code = code.toUpperCase();
+      document.getElementById("code").textContent = code;
+      document.getElementById("open").href = "ceki3d://join?code=" + code;
+      document.getElementById("invite").hidden = false;
+      document.getElementById("broken").hidden = true;
+    }
+    if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
+      document.getElementById("android").hidden = true;
+      document.getElementById("iphone").hidden = false;
+    }
+  </script>
+</body>
+</html>
